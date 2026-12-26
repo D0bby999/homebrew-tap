@@ -5,12 +5,12 @@ Official Homebrew tap for [AnyProfile](https://github.com/D0bby999/anyprofile).
 ## Install AnyProfile (macOS Apple Silicon)
 
 ```bash
-brew tap dobby999/tap
-brew install --cask dobby999/tap/anyprofile
+brew tap d0bby999/tap
+brew install --cask d0bby999/tap/anyprofile
 ```
 
 ## Upgrade
 
 ```bash
-brew upgrade --cask dobby999/tap/anyprofile
+brew upgrade --cask d0bby999/tap/anyprofile
 ```
