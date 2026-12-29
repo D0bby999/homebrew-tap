@@ -1,6 +1,6 @@
 cask "anyprofile" do
-  version "2.0.3"
-  sha256 "4eae71155b3ccc79bb9d56300bfe6c38006ab272e7b10951af34221ca2db57b5"
+  version "2.1.2"
+  sha256 "939017df6d1166dc039aff9fe00597d56c6c978a810d17109366e0b8353eb117"
 
   url "https://github.com/D0bby999/anyprofile/releases/download/v#{version}/AnyProfile-macos-arm64.dmg"
   name "AnyProfile"
